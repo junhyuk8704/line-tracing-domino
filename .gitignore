@@ -1,0 +1,9 @@
+# 실행하면 생기는 파일 (사진, 카메라 맞춤 값, 기록)
+photos/
+real_cam.json
+real_line.json
+time_log.txt
+stop_log.txt
+__pycache__/
+*.pyc
+.DS_Store
